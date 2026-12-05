@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ziad-nagah/ziadportfolio/main/df64a221-9d9f-4c99-98a7-f20d83181b63.gif" width="100%" alt="intro gif"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=180&section=header&text=Ziad%20M.%20Nagah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Arch%20Linux%20user%20%E2%80%A2%20Mate%20addict&descAlignY=58&descSize=18" width="100%"/>
 
@@ -17,6 +16,7 @@
 
 </div>
 
+<img src="https://raw.githubusercontent.com/ziad-nagah/ziadportfolio/main/df64a221-9d9f-4c99-98a7-f20d83181b63.gif" width="100%" alt="intro gif"/>
 
 
 ---

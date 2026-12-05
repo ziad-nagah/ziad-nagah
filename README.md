@@ -17,9 +17,7 @@
 
 </div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ziad-nagah/ziadportfolio/main/ezgif-17d750d525002ce6.gif" width="100%" alt="intro gif"/>
-</div>
+
 
 ---
 

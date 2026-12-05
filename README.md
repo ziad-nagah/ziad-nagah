@@ -187,13 +187,13 @@ flowchart LR
 
 </div>
 
-### 🏆 Trophies
+<!--### 🏆 Trophies
 
 <div align="center">
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=ziad-nagah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7)](https://github.com/ziad-nagah)
 
-</div>
+</div> -->
 
 ---
 

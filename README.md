@@ -216,7 +216,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ziad-nagah/ziadportfolio/output/github-snake-dark.svg" width="100%" alt="snake animation" />
+<img src="https://raw.githubusercontent.com/ziad-nagah/ziad-nagah/output/github-snake-dark.svg" width="100%" alt="snake animation" />
 
 </div>
 

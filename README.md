@@ -183,7 +183,7 @@ flowchart LR
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ziad-nagah&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" />
+<!--<img src="https://github-readme-activity-graph.vercel.app/graph?username=ziad-nagah&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" />-->
 
 </div>
 
